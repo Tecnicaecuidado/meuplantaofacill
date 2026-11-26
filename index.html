@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PlantãoFácil — @tecniecuidado</title>
+<title>PlantãoFácil — @tecnica_e_cuidado</title>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--rose:#f43f5e;--rose-dark:#e11d48;--rose-light:#fda4af;--rose-pale:#fff1f2;--text:#1e1b2e;--soft:#64748b;--bg:#f8f7fc;--white:#fff;--radius:18px;--green:#16a34a;--yellow:#ca8a04;--red:#dc2626;--blue:#2563eb;}
@@ -228,7 +228,7 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
   <div class="ac-card">
     <div class="ac-icon">🏥</div>
     <div class="ac-title">Plantão<em>Fácil</em></div>
-    <div class="ac-sub">@tecniecuidado</div>
+    <div class="ac-sub">@tecnica_e_cuidado</div>
     <label class="ac-label">Código de acesso</label>
     <div class="ac-iw">
       <input class="ac-input" type="password" id="ac-cod" placeholder="Digite seu código..." autocomplete="off" spellcheck="false">
@@ -236,7 +236,7 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
     </div>
     <button class="ac-btn" onclick="verificar()">Entrar no app →</button>
     <div class="ac-erro" id="ac-erro">❌ Código inválido. Tente novamente.</div>
-    <div class="ac-footer">Não tem código? Fale com <strong>@tecniecuidado</strong></div>
+    <div class="ac-footer">Não tem código? Fale com <strong>@tecnica_e_cuidado</strong></div>
   </div>
 </div>
 
@@ -271,17 +271,17 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
     <div class="tab-panel active" id="tab-home">
       <div class="home-hero">
         <h2>Plantão<em>Fácil</em></h2>
-        <p>Ferramentas para o seu plantão • @tecniecuidado</p>
+        <p>Ferramentas para o seu plantão • @tecnica_e_cuidado</p>
         <div class="home-stats">
-          <div class="hs"><div class="hs-n">40+</div><div class="hs-l">Meds</div></div>
-          <div class="hs"><div class="hs-n">8</div><div class="hs-l">Escalas</div></div>
+          <div class="hs"><div class="hs-n">31</div><div class="hs-l">Meds</div></div>
+          <div class="hs"><div class="hs-n">7</div><div class="hs-l">Escalas</div></div>
           <div class="hs"><div class="hs-n">2</div><div class="hs-l">Cálculos</div></div>
-          <div class="hs"><div class="hs-n">10</div><div class="hs-l">Tools</div></div>
+          <div class="hs"><div class="hs-n">11</div><div class="hs-l">Ferramentas</div></div>
         </div>
       </div>
       <div class="aviso">⚠️ Ferramenta de apoio. Confirme sempre com protocolos institucionais.</div>
       <div class="hg">
-        <div class="hc" onclick="irTab('doses',null)"><div class="hc-ico" style="background:#fff1f2">💊</div><div class="hc-name">Calc. de Doses</div><div class="hc-desc">40+ medicamentos</div></div>
+        <div class="hc" onclick="irTab('doses',null)"><div class="hc-ico" style="background:#fff1f2">💊</div><div class="hc-name">Calc. de Doses</div><div class="hc-desc">31 medicamentos</div></div>
         <div class="hc" onclick="irTab('diluicoes',null)"><div class="hc-ico" style="background:#fff7ed">🧪</div><div class="hc-name">Diluições</div><div class="hc-desc">Por classes</div></div>
         <div class="hc" onclick="irTab('calculos',null)"><div class="hc-ico" style="background:#f0fdf4">🧮</div><div class="hc-name">Cálculos</div><div class="hc-desc">Gotejamento + Regra de 3</div></div>
         <div class="hc" onclick="irTab('sinais',null)"><div class="hc-ico" style="background:#faf5ff">💓</div><div class="hc-name">Sinais Vitais</div><div class="hc-desc">Avaliação automática</div></div>
@@ -409,7 +409,7 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
         <button class="etab" onclick="irEscala('braden',this)">Braden</button>
         <button class="etab" onclick="irEscala('ulcera',this)">Úlcera</button>
         <button class="etab" onclick="irEscala('wagner',this)">Wagner</button>
-        <button class="etab" onclick="irEscala('kroulik',this)">Kroulik</button>
+        <button class="etab" onclick="irEscala('kroulik',this)">Bristol</button>
         <button class="etab" onclick="irEscala('rass',this)">RASS</button>
         <button class="etab" onclick="irEscala('morse',this)">MORSE</button>
         <button class="etab" onclick="irEscala('apgar',this)">Apgar</button>
@@ -469,11 +469,11 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
       <!-- KROULIK (Fezes) -->
       <div class="epanel" id="ep-kroulik">
         <div class="card">
-          <div style="font-size:13px;font-weight:700;color:var(--soft);margin-bottom:12px">Classifique o tipo de fezes (Escala de Kroulik / Bristol):</div>
+          <div style="font-size:13px;font-weight:700;color:var(--soft);margin-bottom:12px">Classifique o tipo de fezes (Escala de Bristol):</div>
           <div id="kroulik-opcoes"></div>
           <div class="score-box" style="margin-top:12px">
             <div class="score-n" id="kro-score" style="font-size:22px">—</div>
-            <div class="score-lbl">Escala de Kroulik (Bristol)</div>
+            <div class="score-lbl">Escala de Bristol</div>
             <div class="score-interp" id="kro-interp">Selecione o tipo</div>
           </div>
         </div>
@@ -999,15 +999,18 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-
 
 <script>
 // ===== ACESSO =====
-const CODIGOS=["TECNIE2024","PLANTAO2024","ENFPRO2024","CUIDADO123","TECNIE001","TECNIE002","TECNIE003","TECNIE004","TECNIE005"];
+const SALT='tc-pf_acesso';
+const HASHES=['c99a405d9a406be1ee7ed63fda95594a337b862bb5afbe53f026d5b06b86dc4e'];
+async function hashCod(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(SALT+t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
 function init(){
-  if(localStorage.getItem('pf_acesso')==='ok'){mostrarApp();return;}
+  if(HASHES.includes(localStorage.getItem('pf_acesso'))){mostrarApp();return;}
   document.getElementById('ac-cod').addEventListener('keypress',e=>{if(e.key==='Enter')verificar();});
 }
-function verificar(){
+async function verificar(){
   const c=document.getElementById('ac-cod').value.trim().toUpperCase();
-  if(CODIGOS.includes(c)){
-    localStorage.setItem('pf_acesso','ok');
+  const hc=await hashCod(c);
+  if(HASHES.includes(hc)){
+    localStorage.setItem('pf_acesso',hc);
     const b=document.querySelector('.ac-btn');b.textContent='✓ Acesso liberado!';b.style.background='linear-gradient(135deg,#22c55e,#16a34a)';
     setTimeout(mostrarApp,600);
   } else {
@@ -1031,13 +1034,13 @@ function irTab(id,btn){
 
 // ===== DADOS: MEDICAMENTOS =====
 const MEDS=[
-  {g:'⚠️ Alta Vigilância',nome:'Adrenalina (Epinefrina)',dose:'0,01 mg/kg IV (PCR)',max:'1 mg/dose',via:'IV / IO / ETT',info:'Repetir a cada 3-5 min no PCR.',av:true},
+  {g:'⚠️ Alta Vigilância',nome:'Adrenalina (Epinefrina)',dose:'1 mg IV/IO em bolus (PCR adulto)',max:'1 mg/dose',via:'IV / IO',info:'PCR: repetir a cada 3-5 min, com flush de 20 mL de SF. Pediatria: 0,01 mg/kg (máx. 1 mg). Anafilaxia: 0,5 mg IM.',av:true},
   {g:'⚠️ Alta Vigilância',nome:'Noradrenalina',dose:'0,01–2 mcg/kg/min',max:'Titular conforme PA',via:'IV central contínuo',info:'Vasopressor. Diluir em SG5% ou SF0,9%.',av:true},
-  {g:'⚠️ Alta Vigilância',nome:'Dopamina',dose:'2–20 mcg/kg/min',max:'Titular',via:'IV contínuo',info:'Efeito dose-dependente. Baixa dose: renal. Alta dose: vasopressor.',av:true},
+  {g:'⚠️ Alta Vigilância',nome:'Dopamina',dose:'2–20 mcg/kg/min',max:'Titular',via:'IV contínuo',info:'Efeito dose-dependente: doses menores aumentam FC e contratilidade; doses maiores causam vasoconstrição. Droga vesicante.',av:true},
   {g:'⚠️ Alta Vigilância',nome:'Dobutamina',dose:'2,5–20 mcg/kg/min',max:'Titular',via:'IV contínuo',info:'Inotrópico positivo. Cuidado com taquicardia.',av:true},
   {g:'⚠️ Alta Vigilância',nome:'Insulina Regular',dose:'0,1 UI/kg/h',max:'Individualizar',via:'IV contínuo / SC',info:'Monitorar glicemia a cada 1h. Risco de hipoglicemia.',av:true},
   {g:'⚠️ Alta Vigilância',nome:'Heparina',dose:'80 UI/kg bolus + 18 UI/kg/h',max:'Protocolo institucional',via:'IV contínuo',info:'Monitorar TTPA. Antídoto: protamina.',av:true},
-  {g:'⚠️ Alta Vigilância',nome:'KCl 19,1%',dose:'Máx 10 mEq/h periférico',max:'40 mEq/h central',via:'IV diluído — NUNCA puro',info:'NUNCA em bolus. Monitorar ECG.',av:true},
+  {g:'⚠️ Alta Vigilância',nome:'KCl 19,1%',dose:'Máx 10 mEq/h periférico',max:'Central: até 20 mEq/h (com ECG contínuo)',via:'IV diluído — NUNCA puro',info:'NUNCA em bolus. Monitorar ECG.',av:true},
   {g:'⚠️ Alta Vigilância',nome:'Morfina',dose:'2–4 mg IV lento',max:'Titular conforme dor',via:'IV lento / SC',info:'Monitorar respiração. Antídoto: naloxona.',av:true},
   {g:'⚠️ Alta Vigilância',nome:'Fentanil',dose:'1–2 mcg/kg IV lento',max:'Titular',via:'IV lento / contínuo',info:'Potente analgésico. Monitorar sedação.',av:true},
   {g:'⚠️ Alta Vigilância',nome:'Midazolam',dose:'1–2,5 mg IV lento',max:'7,5 mg/dose',via:'IV lento / IM',info:'Sedativo. Antídoto: flumazenil.',av:true},
@@ -1061,7 +1064,6 @@ const MEDS=[
   {g:'💉 Outros',nome:'Ondansetrona',dose:'4–8 mg IV 8/8h',max:'32 mg/dia',via:'IV lento em 15-30 min / IM / VO',info:'Antiemético. Infundir lentamente.'},
   {g:'💉 Outros',nome:'Metoclopramida',dose:'10 mg IV 8/8h',max:'30 mg/dia',via:'IV lento em 15 min / IM / VO',info:'Risco de sinais extrapiramidais.'},
   {g:'💉 Outros',nome:'Omeprazol',dose:'40 mg IV 1x/dia',max:'80 mg/dia',via:'IV em 20-30 min',info:'Infundir em 20-30 min.'},
-  {g:'💉 Outros',nome:'Ranitidina',dose:'50 mg IV 8/8h',max:'150 mg/dia',via:'IV em 20 min / IM / VO',info:'Diluir em 20mL SF0,9%.'},
   {g:'💉 Outros',nome:'Fitomenadiona (Vit. K)',dose:'10 mg IV lento',max:'40 mg/dia',via:'IV lento / IM / SC',info:'Reverter anticoagulação com warfarina.'},
 ];
 
@@ -1287,11 +1289,19 @@ function calcularDose(){
   const peso=parseFloat(document.getElementById('calc-peso').value);
   const res=document.getElementById('calc-res');
   if(!peso||peso<=0){res.innerHTML='';return;}
-  const match=medAtual.dose.match(/([\d.]+)(?:–([\d.]+))?\s*(mg|mcg|UI|mEq)\/kg/i);
+  const num=x=>parseFloat(String(x).replace(',','.'));
+  const fmt=x=>x.toLocaleString('pt-BR',{maximumFractionDigits:2});
+  const re=/(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*(\d+(?:[.,]\d+)?))?\s*(mg|mcg|UI|mEq)\/kg(\/(?:min|h))?(?:\s+(bolus))?/gi;
+  const ms=[...medAtual.dose.matchAll(re)];
   let html='';
-  if(match){
-    const u=match[3],min=parseFloat(match[1]),max=match[2]?parseFloat(match[2]):null;
-    html=`<div class="res res-b"><strong>Para ${peso} kg:</strong><br>Dose mínima: <strong>${(min*peso).toFixed(2)} ${u}</strong>${max?`<br>Dose máxima: <strong>${(max*peso).toFixed(2)} ${u}</strong>`:''}<br><small>Dose máx referência: ${medAtual.max}</small></div>`;
+  if(ms.length){
+    html=`<div class="res res-b"><strong>Para ${fmt(peso)} kg:</strong>`;
+    ms.forEach(m=>{
+      const u=m[3]+(m[4]||''),a=num(m[1])*peso,b=m[2]?num(m[2])*peso:null;
+      const rot=m[5]?'Bolus: ':(m[4]?'Infusão: ':'Dose: ');
+      html+=`<br>${rot}<strong>${fmt(a)}${b!==null?' a '+fmt(b):''} ${u}</strong>`;
+    });
+    html+=`<br><small>Referência: ${medAtual.dose} · Máx: ${medAtual.max}</small></div>`;
   }else{
     html=`<div class="res res-b"><strong>Dose referência:</strong> ${medAtual.dose}<br><small>Dose não calculada por peso. Veja as observações.</small></div>`;
   }
